@@ -1,0 +1,20 @@
+# STM32CubeIDE
+Debug/
+Release/
+.metadata/
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
